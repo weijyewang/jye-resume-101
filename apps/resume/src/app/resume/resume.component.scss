@@ -113,6 +113,10 @@ h1 {
     &:hover { background: var(--accent); color: var(--bg); }
 }
 
+.keep-together {
+  white-space: nowrap;
+}
+
 /* Runs to the edge of the screen, because the photo itself ends at the shoulder. */
 .portrait {
     --bleed: calc(max(0px, (100vw - 68rem) / 2) + 3rem);
