@@ -28,17 +28,13 @@ body {
 
 @media print {
   @page {
-    margin: 10mm;
+    margin: 11mm 15mm;
     size: A4 portrait;
-    background: #171717;
   }
 
   html,
-  body,
-  .resume-container {
-    -webkit-print-color-adjust: exact;
-    background: #171717 !important;
-    print-color-adjust: exact;
+  body {
+    background: #fff !important;
   }
 }
 
@@ -370,7 +366,7 @@ template {
 
 html,
 body {
-  font-size: 16px;
+  font-size: 100%;
   width: 100%;
   min-height: 100%;
   background-color: #171717;

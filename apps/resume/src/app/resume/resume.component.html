@@ -1,282 +1,186 @@
-<div class="resume-page" id="top">
-    <section class="hero-panel" aria-labelledby="candidate-name">
-        <div class="hero-copy">
-            <div class="hero-overline">Staff Engineer / Front-End Architecture</div>
-            <h1 class="candidate-name" id="candidate-name">Wei-Jye Wang</h1>
-            <div class="career-signals" aria-label="Career highlights">
-                <a class="employer-link" href="#intel"><span>Previously at</span><strong>Intel</strong></a>
-                <a class="employer-link" href="#oracle"><span>Previously at</span><strong>Oracle</strong></a>
-                <a class="employer-link" href="#nintex"><span>Currently at</span><strong>Nintex</strong></a>
-            </div>
-            <p class="hero-intro">
-                Staff Engineer at Nintex, with previous experience at Intel and Oracle and more than a decade building React and Next.js products, Angular applications,
-                internal platforms, and supporting APIs. Strongest in TypeScript, UI architecture, Nx monorepos, and developer
-                experience, with enough backend depth to move product work end to end when scope crosses the stack.
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="page" id="top">
+    <header class="masthead">
+        <div class="masthead-copy">
+            <h1>Wei-Jye Wang</h1>
+            <p class="role">Staff Engineer, front-end architecture</p>
+            <p class="intro">
+                I turn the work of many teams into one coherent product. At Nintex I lead front-end architecture for a React
+                platform that brings together more than 20 microfrontends and remote modules, in a codebase with over
+                100 contributors this year. Previously at Oracle and Intel.
             </p>
-
-            <div class="role-pills" title="target roles">
-                <span class="role-pill">Staff Engineer</span>
-                <span class="role-pill">React / Next.js Lead</span>
-                <span class="role-pill">Product Platform Engineer</span>
-            </div>
-
+            <a class="pdf-link" href="assets/wei-jye-wang-resume.pdf" download>Download resume (PDF)</a>
         </div>
+        <img class="portrait" src="assets/profile-portrait.jpg" width="480" height="554" alt="Portrait of Wei-Jye Wang">
+        <address class="contact" aria-label="Contact details">
+            <ul>
+                <li><span class="label">Email</span> <a href="mailto:wang.weijye@gmail.com">wang.weijye&#64;gmail.com</a></li>
+                <li><span class="label">Phone</span> <a href="tel:+60126965947">+60 12 696 5947</a></li>
+                <li><span class="label">LinkedIn</span> <a href="https://www.linkedin.com/in/wei-jye-wang">in/wei-jye-wang</a></li>
+                <li><span class="label">GitHub</span> <a href="https://github.com/weijyewang">weijyewang</a></li>
+                <li><span class="label">Location</span> <span class="value">Penang, Malaysia</span></li>
+            </ul>
+        </address>
+    </header>
 
-        <div class="hero-aside">
-            <div class="candidate-img-container">
-                <img class="candidate-img" src="/assets/profile-portrait.png" width="666" height="768" alt="Wei-Jye Wang portrait">
-            </div>
+    <main id="main" tabindex="-1">
+        <section aria-labelledby="experience-heading">
+            <h2 id="experience-heading">Experience</h2>
+
+            <article class="job" aria-labelledby="nintex">
+                <div class="employer">
+                    <img src="assets/nintex-linkedin.jpg" width="40" height="40" alt="">
+                    <div>
+                        <h3 id="nintex">Nintex</h3>
+                        <p>Remote, Malaysia</p>
+                    </div>
+                </div>
+                <div class="roles">
+                    <div class="position">
+                        <h4>Staff Engineer</h4>
+                        <p class="dates">Oct 2026 – Present</p>
+                        <p class="note">Promoted from Senior Engineer</p>
+                        <ul>
+                            <li><strong>Architecture:</strong> Lead front-end architecture for the React host and its microfrontends, setting the contracts that let teams build and deploy independently while customers see one product.</li>
+                            <li><strong>Cross-team change:</strong> Moved six product areas to platform-owned navigation through an optional, backward-compatible contract that did not depend on a coordinated release.</li>
+                            <li><strong>Platform standards:</strong> Set how the whole platform looks and behaves, from page layout and navigation to loading and empty states, and carried those standards into the microfrontend repositories.</li>
+                            <li><strong>AI-assisted engineering:</strong> Created a versioned package and local MCP server that give coding agents the platform’s architecture, accessibility and localisation rules, with a check teams can run in CI.</li>
+                            <li><strong>Engineering quality:</strong> Refocused the test suite on behaviour that matters, replacing tests that could never fail with ones that catch real faults, and simplified the CI and release pipelines every contributor relies on.</li>
+                            <li><strong>Technical direction:</strong> Write the specifications and proposals behind platform investments, and review architecture plans from other teams.</li>
+                        </ul>
+                    </div>
+                    <div class="position">
+                        <h4>Senior Engineer</h4>
+                        <p class="dates">Aug 2021 – Oct 2026</p>
+                        <ul>
+                            <li>Pioneered the foundation for a new platform experience, setting its architecture and infrastructure from the proposal stage and championing Next.js as its framework.</li>
+                            <li>Drove one of the company’s largest interface modernisation efforts of the year, moving navigation, layouts and shared patterns to a new design system. Built the opt-in that let customers switch when ready, with the old experience still running.</li>
+                            <li>Resolved Module Federation version conflicts with a reusable configuration that other teams used to adopt the design system, sparing each from solving the same problem.</li>
+                            <li>Automated linting, test coverage and accessibility checks, and fixed barriers across navigation and sign-in to support WCAG 2.1 compliance.</li>
+                            <li>Led a form styling initiative from exploration to general availability, and led the first stage of moving the form designer to a shared localisation framework.</li>
+                            <li>Moved form settings into a microfrontend with its own delivery pipeline, and built the supporting APIs.</li>
+                            <li>Led early planning for moving customer solutions between environments, then built the import and export interface.</li>
+                            <li>Presented AI-assisted development with GitHub Copilot at the company’s product all-hands.</li>
+                            <li>Mentored an intern and junior engineers, contributed to hiring and helped new team members settle in.</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <article class="job" aria-labelledby="oracle">
+                <div class="employer">
+                    <img src="assets/oracle-linkedin.jpg" width="40" height="40" alt="">
+                    <div>
+                        <h3 id="oracle">Oracle</h3>
+                        <p>Kuala Lumpur, Malaysia</p>
+                    </div>
+                </div>
+                <div class="roles">
+                    <div class="position">
+                        <h4>Senior Software Engineer</h4>
+                        <p class="dates">Dec 2020 – Jul 2021</p>
+                        <ul>
+                            <li>Delivered progressive web applications for cruise ship management with TypeScript, Preact and Oracle JET.</li>
+                            <li>Built proofs of concept and reviewed code for products adopting the Oracle Redwood design system.</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <article class="job" aria-labelledby="vector">
+                <div class="employer">
+                    <img src="assets/vector.png" width="40" height="40" alt="">
+                    <div>
+                        <h3 id="vector">Vector Solutions</h3>
+                        <p>Penang, Malaysia</p>
+                    </div>
+                </div>
+                <div class="roles">
+                    <div class="position">
+                        <h4>Software Engineer</h4>
+                        <p class="dates">Jan 2018 – Jan 2020</p>
+                        <ul>
+                            <li>Led delivery of web, Android and iOS applications for cargo security and tracking, using Angular and Ionic.</li>
+                            <li>Designed the interfaces as well as building them, and presented the product in demos.</li>
+                            <li>Onboarded teammates and helped plan delivery across project milestones.</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <article class="job" aria-labelledby="intel">
+                <div class="employer">
+                    <img src="assets/intel-linkedin.jpg" width="40" height="40" alt="">
+                    <div>
+                        <h3 id="intel">Intel</h3>
+                        <p>Penang, Malaysia</p>
+                    </div>
+                </div>
+                <div class="roles">
+                    <div class="position">
+                        <h4>Software Engineer</h4>
+                        <p class="dates">Sep 2014 – Jan 2018</p>
+                        <ul>
+                            <li>Joined as a graduate trainee and became a Software Engineer within eight months.</li>
+                            <li>Built a generator for scaffolding Angular projects, and contributed to the reusable framework and build tooling behind Angular and Node.js applications.</li>
+                            <li>Delivered internal and product-facing applications, and mentored graduate trainees and interns.</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Skills</h2>
+            <dl class="skills">
+                <div>
+                    <dt>Architecture</dt>
+                    <dd>Microfrontends, Module Federation, design systems, monorepos (Nx, Lerna)</dd>
+                </div>
+                <div>
+                    <dt>Front end</dt>
+                    <dd>TypeScript, React, Next.js, Angular, Redux, accessibility, localisation</dd>
+                </div>
+                <div>
+                    <dt>Back end and delivery</dt>
+                    <dd>Node.js, NestJS, Azure Pipelines, Jest, Playwright, Cypress</dd>
+                </div>
+                <div>
+                    <dt>AI-assisted engineering</dt>
+                    <dd>Claude Code, GitHub Copilot, spec-driven development, shared agent standards</dd>
+                </div>
+            </dl>
+        </section>
+
+        <div class="pair">
+            <section aria-labelledby="education-heading">
+                <h2 id="education-heading">Education</h2>
+                <ul class="plain">
+                    <li>
+                        <h3>Bachelor of Computer Science</h3>
+                        <p>University of Wollongong, 2012 – 2014</p>
+                    </li>
+                    <li>
+                        <h3>Diploma in Information Technology</h3>
+                        <p>INTI International College Penang, 2009 – 2011</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="languages-heading">
+                <h2 id="languages-heading">Languages</h2>
+                <dl class="languages">
+                    <div><dt>English</dt><dd>Professional</dd></div>
+                    <div><dt>Chinese</dt><dd>Professional</dd></div>
+                    <div><dt>Malay</dt><dd>Working</dd></div>
+                    <div><dt>Cantonese</dt><dd>Conversational</dd></div>
+                </dl>
+            </section>
         </div>
+    </main>
 
-        <div class="hero-highlights">
-            <div class="highlight-card">
-                <div class="highlight-value">11+ years</div>
-                <div class="highlight-label">shipping production web products and internal engineering tools</div>
-            </div>
-            <div class="highlight-card">
-                <div class="highlight-value">React + Next.js</div>
-                <div class="highlight-label">current focus across product UI architecture, App Router patterns, and maintainable delivery</div>
-            </div>
-            <div class="highlight-card">
-                <div class="highlight-value">Angular + Nx</div>
-                <div class="highlight-label">strong in Angular delivery, Nx monorepo ownership, and frontend platform architecture</div>
-            </div>
-            <div class="highlight-card">
-                <div class="highlight-value">Spec-driven AI</div>
-                <div class="highlight-label">GitHub Copilot and spec-kit, guided by clear specifications, code review, and validation</div>
-            </div>
-        </div>
-    </section>
-
-    <section class="contact-panel" id="contact" aria-label="Contact details">
-        <a class="contact-card" href="https://weijyewang.github.io/" target="_blank" rel="noreferrer">
-            <i class="icon fa-solid fa-globe" aria-hidden="true"></i>
-            <span>weijyewang.github.io</span>
-        </a>
-        <a class="contact-card" href="mailto:wang.weijye@gmail.com">
-            <i class="icon fa-solid fa-envelope"></i>
-            <span>wang.weijye@gmail.com</span>
-        </a>
-        <a class="contact-card" href="tel:+60126965947">
-            <i class="icon fa-solid fa-mobile-screen"></i>
-            <span>+6012 696 5947</span>
-        </a>
-        <div class="contact-card static-card">
-            <i class="icon fa-solid fa-location-dot"></i>
-            <span>Penang, Malaysia</span>
-        </div>
-        <a class="contact-card" href="https://www.linkedin.com/in/wei-jye-wang" target="_blank" rel="noreferrer">
-            <i class="icon fa-brands fa-linkedin"></i>
-            <span>linkedin.com/in/wei-jye-wang</span>
-        </a>
-        <a class="contact-card" href="https://github.com/weijyewang" target="_blank" rel="noreferrer">
-            <i class="icon fa-brands fa-github"></i>
-            <span>github.com/weijyewang</span>
-        </a>
-    </section>
-
-    <div class="content-grid">
-        <aside class="sidebar-column">
-            <section class="content-card" title="skills" id="expertise">
-                <h2 class="section-header">Core Stack</h2>
-                <div class="tag-cloud">
-                    <span class="tag">GitHub Copilot</span>
-                    <span class="tag">GitHub spec-kit</span>
-                    <span class="tag">React</span>
-                    <span class="tag">Next.js</span>
-                    <span class="tag">TypeScript</span>
-                    <span class="tag">JavaScript</span>
-                    <span class="tag">HTML</span>
-                    <span class="tag">CSS</span>
-                    <span class="tag">SCSS</span>
-                    <span class="tag">Angular</span>
-                    <span class="tag">Nx</span>
-                    <span class="tag">Node.js</span>
-                    <span class="tag">NestJS</span>
-                    <span class="tag">Accessibility</span>
-                    <span class="tag">Microfrontends</span>
-                    <span class="tag">PWAs</span>
-                    <span class="tag">Design Systems</span>
-                    <span class="tag">CI Pipelines</span>
-                    <span class="tag">Azure Pipelines</span>
-                    <span class="tag">Spec-Driven AI Development</span>
-                </div>
-            </section>
-
-            <section class="content-card" title="education">
-                <h2 class="section-header">Education</h2>
-
-                <div class="education-item-group">
-                    <div class="program-name">Bachelor of Computer Science</div>
-                    <div class="university-group">
-                        <div class="university-logo-container">
-                            <img class="university-logo" src="/assets/uow.png" height="50" width="50" alt="UOW logo">
-                        </div>
-                        <div class="university-details">
-                            <div class="university-name">University of Wollongong</div>
-                            <div class="enrollment-period">Feb 2012 - Aug 2014</div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="education-item-group">
-                    <div class="program-name">Diploma in Information Technology</div>
-                    <div class="university-group">
-                        <div class="university-logo-container">
-                            <img class="university-logo" src="/assets/inti.jpeg" width="50" alt="Inti logo">
-                        </div>
-                        <div class="university-details">
-                            <div class="university-name">Inti International College Penang</div>
-                            <div class="enrollment-period">May 2009 - Dec 2011</div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="education-item-group">
-                    <div class="program-name">High School Diploma, Science Stream</div>
-                    <div class="university-group">
-                        <div class="university-logo-container">
-                            <img class="university-logo" src="/assets/clhs.jpg" width="50" alt="Chung Ling High School logo">
-                        </div>
-                        <div class="university-details">
-                            <div class="university-name">Chung Ling High School</div>
-                            <div class="enrollment-period">Jan 2004 - Dec 2008</div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="content-card" title="languages">
-                <h2 class="section-header">Languages</h2>
-                <div class="language-item"><span>English</span><strong>Professional</strong></div>
-                <div class="language-item"><span>Chinese</span><strong>Professional</strong></div>
-                <div class="language-item"><span>Malay</span><strong>Working</strong></div>
-                <div class="language-item"><span>Cantonese</span><strong>Conversational</strong></div>
-            </section>
-        </aside>
-
-        <main class="main-column">
-            <section class="content-card" title="summary">
-                <h2 class="section-header">Professional Summary</h2>
-                <p class="summary-copy">
-                    As a Staff Engineer at Nintex, I combine frontend architecture, product thinking, and hands-on delivery.
-                    My background spans enterprise applications, internal frameworks, customer-facing web products, and hybrid mobile apps.
-                    I lead technical direction for React microfrontend experiences, shared design systems, and common navigation,
-                    building on hands-on delivery across React, Next.js, Angular, and Nx monorepos.
-                    Across those environments, I have consistently been the engineer who helps translate ambiguous requirements into stable,
-                    maintainable interfaces while also improving code quality, team workflow, and delivery confidence.
-                </p>
-            </section>
-
-            <section class="content-card" title="experience" id="experience">
-                <h2 class="section-header">Selected Experience</h2>
-
-                <div class="experience-item-group current-role" id="nintex">
-                    <div class="company-section">
-                        <span class="company-logo-frame">
-                            <img class="company-logo" src="/assets/nintex-linkedin.jpg" width="100" height="100" alt="Nintex logo">
-                        </span>
-                        <div class="company-details">
-                            <div class="company-badge">Current</div>
-                            <h3 class="company-name">Nintex</h3>
-                            <div class="job-title">Staff Engineer</div>
-                            <div class="meta-line">Oct 2026 - Present · Promoted from Senior Engineer</div>
-                            <div class="meta-line">Remote</div>
-                        </div>
-                    </div>
-                    <div class="experience-details-group">
-                        <ul>
-                            <li>Lead architecture and technical direction for the platform experience across React microfrontends, defining integration patterns between host applications and independently delivered child applications.</li>
-                            <li>Drive the rollout of a shared design system and common navigation across microfrontends, aligning multiple teams around a consistent product experience.</li>
-                            <li>Coordinate releases across teams to deliver shared platform capabilities and integrate changes across host and child applications.</li>
-                            <li>Drive team adoption of specification-driven AI-assisted development with GitHub Copilot and GitHub spec-kit. Apply explicit requirements, architectural constraints, and acceptance criteria to day-to-day coding, with engineer-owned review and validation.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-details-group trainee-block">
-                        <div class="job-title">Senior Engineer</div>
-                        <div class="meta-line">Aug 2021 - Oct 2026 · Malaysia</div>
-                        <ul>
-                            <li>Built React and Next.js product experiences in an Nx monorepo, including App Router flows, shared UI patterns, and maintainable frontend architecture.</li>
-                            <li>Delivered Angular forms within a React workflow platform, alongside React microfrontends and supporting microservices using TypeScript, Node.js, and NestJS.</li>
-                            <li>Improved maintainability through shared tooling, code organization, accessibility practices, and code review.</li>
-                            <li>Owned frontend-led features across the stack and partnered with DevOps on CI pipelines and delivery workflows.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="experience-item-group" id="oracle">
-                    <div class="company-section">
-                        <span class="company-logo-frame">
-                            <img class="company-logo" src="/assets/oracle-linkedin.jpg" height="100" width="100" alt="Oracle logo">
-                        </span>
-                        <div class="company-details">
-                            <h3 class="company-name">Oracle</h3>
-                            <div class="job-title">Senior Software Engineer</div>
-                            <div class="meta-line">Dec 2020 - Jul 2021</div>
-                            <div class="meta-line">Kuala Lumpur, Malaysia</div>
-                        </div>
-                    </div>
-                    <div class="experience-details-group">
-                        <ul>
-                            <li>Delivered Progressive Web Applications for cruise ship management using HTML5, SCSS, JavaScript, TypeScript, Preact, and Oracle JET.</li>
-                            <li>Supported proof-of-concept work and code reviews for products aligned with the Oracle Redwood design framework.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="experience-item-group">
-                    <div class="company-section">
-                        <span class="company-logo-frame">
-                            <img class="company-logo" src="/assets/vector.png" height="52" width="52" alt="Vector logo">
-                        </span>
-                        <div class="company-details">
-                            <h3 class="company-name">Vector Solutions Sdn Bhd</h3>
-                            <div class="job-title">Software Engineer</div>
-                            <div class="meta-line">Jan 2018 - Jan 2020</div>
-                            <div class="meta-line">Penang, Malaysia</div>
-                        </div>
-                    </div>
-                    <div class="experience-details-group">
-                        <ul>
-                            <li>Led delivery of web and hybrid Android and iOS applications for cargo security and tracking, using Angular, Ionic, and supporting open-source tooling.</li>
-                            <li>Combined engineering and UI design work to ship polished interfaces and supporting marketing assets.</li>
-                            <li>Ran demos, onboarded teammates, and helped coordinate planning and delivery across project milestones.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="experience-item-group" id="intel">
-                    <div class="company-section">
-                        <span class="company-logo-frame">
-                            <img class="company-logo" src="/assets/intel-linkedin.jpg" height="100" width="100" alt="Intel logo">
-                        </span>
-                        <div class="company-details">
-                            <h3 class="company-name">Intel Corporation</h3>
-                            <div class="job-title">Software Engineer</div>
-                            <div class="meta-line">May 2015 - Jan 2018</div>
-                            <div class="meta-line">Penang, Malaysia</div>
-                        </div>
-                    </div>
-                    <div class="experience-details-group">
-                        <ul>
-                            <li>Built internal and product-facing web applications with HTML5, CSS, JavaScript, Angular, AngularJS, Node.js, and Grunt.</li>
-                            <li>Contributed to reusable framework and infrastructure work using AngularJS, Node.js, Gulp, and open-source libraries.</li>
-                            <li>Mentored graduate trainees and interns through hands-on technical guidance and project support.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-details-group trainee-block">
-                        <div class="job-title">Graduate Trainee</div>
-                        <div class="meta-line">Sep 2014 - May 2015</div>
-                        <ul>
-                            <li>Built a generator for scaffolding Angular-based web projects and created RESTful APIs using Node.js and Express.</li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
-        </main>
-    </div>
-    <footer class="page-footer">
-        <span>Wei-Jye Wang &middot; Penang, Malaysia</span>
-        <a href="#top">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    <footer>
+        <a href="#top">Back to top</a>
     </footer>
 </div>

@@ -67,6 +67,14 @@ Run `ng g component my-component --project=my-app` to generate a new component.
 
 Run `ng build my-app` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
 
+## Updating the PDF resume
+
+`apps/resume/src/assets/wei-jye-wang-resume.pdf` is printed from the page itself. After changing the content, run `npm start resume` and regenerate it:
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --user-data-dir="$(mktemp -d)" --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf="$PWD/apps/resume/src/assets/wei-jye-wang-resume.pdf" http://localhost:4200/
+```
+
 ## Running unit tests
 
 Run `ng test my-app` to execute the unit tests via [Jest](https://jestjs.io).
