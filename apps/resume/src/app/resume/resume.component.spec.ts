@@ -45,4 +45,15 @@ describe('ResumeComponent', () => {
     expect(ids.length).toBeGreaterThan(0);
     ids.forEach((id) => expect(root.querySelector(`#${id}`)).not.toBeNull());
   });
+
+  it('should draw the header ribbon and hide it from assistive technology', () => {
+    const ribbon: SVGElement = fixture.nativeElement.querySelector('.ribbon');
+    const paths = Array.from(ribbon.querySelectorAll('path'));
+
+    expect(ribbon.getAttribute('aria-hidden')).toBe('true');
+    expect(paths.length).toBeGreaterThan(0);
+    paths.forEach((path) => {
+      expect(path.getAttribute('d')).toMatch(/^M[-\d. L]+$/);
+    });
+  });
 });

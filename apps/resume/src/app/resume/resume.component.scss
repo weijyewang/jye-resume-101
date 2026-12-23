@@ -53,19 +53,41 @@ a:focus-visible, main:focus-visible {
     &:focus-visible { outline-color: var(--ink); }
 }
 
-.page {
+.page, .masthead, .contact {
     max-width: 68rem;
     margin: 0 auto;
-    padding: 5rem 3rem 3rem;
+    padding-inline: 3rem;
 }
 
+.page { padding-bottom: 3rem; }
+
 /* Masthead */
-.masthead {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 13rem;
-    gap: 3rem 4rem;
-    align-items: start;
+.hero {
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(ellipse 42% 70% at 72% 55%, #43342b 0%, #2a2421 45%, transparent 100%);
+
+    /* The single thread the ribbon narrows into. */
+    &::after {
+        content: "";
+        position: absolute;
+        inset: auto 0 0;
+        height: 1px;
+        background: linear-gradient(90deg, var(--accent) 20%, var(--line) 65%);
+    }
 }
+
+.ribbon { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.masthead {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 29rem);
+    gap: 2rem;
+    min-height: 40rem;
+}
+
+.masthead-copy { padding: 5rem 0 13rem; }
 
 h1 {
     font-family: var(--serif);
@@ -91,20 +113,38 @@ h1 {
     &:hover { background: var(--accent); color: var(--bg); }
 }
 
+/* Runs to the edge of the screen, because the photo itself ends at the shoulder. */
 .portrait {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    object-position: center 30%;
-    border-radius: 3px;
+    --bleed: calc(max(0px, (100vw - 68rem) / 2) + 3rem);
+    position: relative;
+    align-self: end;
+    justify-self: end;
+    width: min(36rem, 100% + var(--bleed));
+    margin-right: calc(-1 * var(--bleed));
+
+    img { display: block; width: 100%; height: auto; }
+}
+
+/* A dark copy behind the photo, so the ribbon never shows through its fade. */
+.portrait-backing { position: absolute; inset: 0; filter: brightness(0.1); }
+
+.portrait-photo {
+    position: relative;
+    -webkit-mask-image: linear-gradient(#000 66%, transparent 99%);
+    mask-image: linear-gradient(#000 66%, transparent 99%);
+}
+
+/* Very wide screens: stay near the text and soften the shoulder instead. */
+@media screen and (min-width: 112rem) {
+    .portrait {
+        --bleed: 14rem;
+        -webkit-mask-image: linear-gradient(90deg, #000 70%, transparent);
+        mask-image: linear-gradient(90deg, #000 70%, transparent);
+    }
 }
 
 .contact {
-    grid-column: 1 / -1;
-    padding: 1.25rem 0;
-    border-block: 1px solid var(--line);
+    padding-block: 1.25rem;
     font-style: normal;
 
     ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; list-style: none; }
@@ -188,16 +228,19 @@ footer { margin-top: 4.5rem; padding-top: 1.5rem; border-top: 1px solid var(--li
 footer a { display: inline-block; padding-block: 0.25rem; }
 
 @media screen and (max-width: 56rem) {
-    .page { padding: 3rem 1.5rem 2rem; }
-    .masthead { grid-template-columns: minmax(0, 1fr) 9rem; gap: 2rem; }
+    .page, .masthead, .contact { padding-inline: 1.5rem; }
+    .masthead { grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 1rem; }
+    .masthead-copy { padding: 3.5rem 0 12rem; }
+    .portrait { --bleed: 1.5rem; }
     .job, .skills > div { grid-template-columns: minmax(0, 1fr); }
     section { margin-top: 3.5rem; }
 }
 
 @media screen and (max-width: 38rem) {
-    .page { padding-inline: 1.25rem; }
-    .masthead { grid-template-columns: minmax(0, 1fr); }
-    .portrait { grid-row: 1; width: 7.5rem; }
+    .page, .masthead, .contact { padding-inline: 1.25rem; }
+    .masthead { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .masthead-copy { padding: 3rem 0 2rem; }
+    .portrait { justify-self: end; --bleed: 1.25rem; width: min(100% + var(--bleed), 26rem); }
     .contact ul { display: grid; gap: 0.75rem; }
     .contact li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); align-items: baseline; }
     .contact a { overflow-wrap: anywhere; }
@@ -220,13 +263,16 @@ footer a { display: inline-block; padding-block: 0.25rem; }
         line-height: 1.42;
     }
 
-    .skip-link, .pdf-link, .portrait, .employer img, footer { display: none; }
-    .page { max-width: none; padding: 0; }
-    .masthead { display: block; }
+    .skip-link, .pdf-link, .ribbon, .portrait, .employer img, footer { display: none; }
+    .page, .masthead, .contact { max-width: none; padding: 0; }
+    .hero { background: none; }
+    .hero::after { content: none; }
+    .masthead { display: block; min-height: 0; }
+    .masthead-copy { padding: 0; }
     h1 { font-size: 27pt; }
     .role { margin-top: 2pt; font-size: 12pt; }
     .intro { max-width: none; margin-top: 7pt; font-size: 10pt; }
-    .contact { margin-top: 9pt; padding: 6pt 0; }
+    .contact { margin-top: 9pt; padding: 6pt 0; border-block: 1px solid var(--line); }
     .contact ul { gap: 4pt 12pt; }
     .label { font-size: 8pt; }
     a { text-decoration: none; }

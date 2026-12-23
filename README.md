@@ -69,11 +69,13 @@ Run `ng build my-app` to build the project. The build artifacts will be stored i
 
 ## Updating the PDF resume
 
-`apps/resume/src/assets/wei-jye-wang-resume.pdf` is printed from the page itself. After changing the content, run `npm start resume` and regenerate it:
+`apps/resume/src/assets/wei-jye-wang-resume.pdf` is generated from the page itself, in its on-screen design. After changing the content, run `npm start resume` and regenerate it:
 
 ```bash
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --user-data-dir="$(mktemp -d)" --no-pdf-header-footer --virtual-time-budget=8000 --print-to-pdf="$PWD/apps/resume/src/assets/wei-jye-wang-resume.pdf" http://localhost:4200/
+node tools/generate-pdf.mjs
 ```
+
+It needs Google Chrome. Set `CHROME_PATH` if Chrome is not in the default macOS location. Check that the result is still two pages.
 
 ## Running unit tests
 

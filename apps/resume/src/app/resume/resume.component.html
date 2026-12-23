@@ -1,29 +1,50 @@
 <a class="skip-link" href="#main">Skip to main content</a>
 
-<div class="page" id="top">
-    <header class="masthead">
-        <div class="masthead-copy">
-            <h1>Wei-Jye Wang</h1>
-            <p class="role">Staff Engineer, front-end architecture</p>
-            <p class="intro">
-                I turn the work of many teams into one coherent product. At Nintex I lead front-end architecture for a React
-                platform that brings together more than 20 microfrontends and remote modules, in a codebase with over
-                100 contributors this year. Previously at Oracle and Intel.
-            </p>
-            <a class="pdf-link" href="assets/wei-jye-wang-resume.pdf" download>Download resume (PDF)</a>
+<header id="top">
+    <div class="hero">
+        <svg #ribbon class="ribbon" [attr.viewBox]="ribbonViewBox" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <defs>
+                <linearGradient id="silk" gradientUnits="userSpaceOnUse" x1="1440" y1="80" x2="120" y2="620">
+                    <stop offset="0" stop-color="#ffb99a" />
+                    <stop offset="0.45" stop-color="#f0d5a8" />
+                    <stop offset="1" stop-color="#d3c194" />
+                </linearGradient>
+            </defs>
+            <g stroke="url(#silk)" stroke-opacity="0.5">
+                @for (thread of threads; track $index) {
+                <path [attr.d]="thread" vector-effect="non-scaling-stroke" />
+                }
+            </g>
+        </svg>
+        <div class="masthead">
+            <div class="masthead-copy">
+                <h1>Wei-Jye Wang</h1>
+                <p class="role">Staff Engineer, front-end architecture</p>
+                <p class="intro">
+                    I turn the work of many teams into one coherent product. At Nintex I lead front-end architecture for a React
+                    platform that brings together more than 20 microfrontends and remote modules, in a codebase with over
+                    100 contributors this year. Previously at Oracle and Intel.
+                </p>
+                <a class="pdf-link" href="assets/wei-jye-wang-resume.pdf" download>Download resume (PDF)</a>
+            </div>
+            <div class="portrait">
+                <img class="portrait-backing" src="assets/portrait-cutout.webp" width="666" height="655" alt="">
+                <img class="portrait-photo" src="assets/portrait-cutout.webp" width="666" height="655" alt="Portrait of Wei-Jye Wang">
+            </div>
         </div>
-        <img class="portrait" src="assets/profile-portrait.jpg" width="480" height="554" alt="Portrait of Wei-Jye Wang">
-        <address class="contact" aria-label="Contact details">
-            <ul>
-                <li><span class="label">Email</span> <a href="mailto:wang.weijye@gmail.com">wang.weijye&#64;gmail.com</a></li>
-                <li><span class="label">Phone</span> <a href="tel:+60126965947">+60 12 696 5947</a></li>
-                <li><span class="label">LinkedIn</span> <a href="https://www.linkedin.com/in/wei-jye-wang">in/wei-jye-wang</a></li>
-                <li><span class="label">GitHub</span> <a href="https://github.com/weijyewang">weijyewang</a></li>
-                <li><span class="label">Location</span> <span class="value">Penang, Malaysia</span></li>
-            </ul>
-        </address>
-    </header>
+    </div>
+    <address class="contact" aria-label="Contact details">
+        <ul>
+            <li><span class="label">Email</span> <a href="mailto:wang.weijye@gmail.com">wang.weijye&#64;gmail.com</a></li>
+            <li><span class="label">Phone</span> <a href="tel:+60126965947">+60 12 696 5947</a></li>
+            <li><span class="label">LinkedIn</span> <a href="https://www.linkedin.com/in/wei-jye-wang">in/wei-jye-wang</a></li>
+            <li><span class="label">GitHub</span> <a href="https://github.com/weijyewang">weijyewang</a></li>
+            <li><span class="label">Location</span> <span class="value">Penang, Malaysia</span></li>
+        </ul>
+    </address>
+</header>
 
+<div class="page">
     <main id="main" tabindex="-1">
         <section aria-labelledby="experience-heading">
             <h2 id="experience-heading">Experience</h2>
